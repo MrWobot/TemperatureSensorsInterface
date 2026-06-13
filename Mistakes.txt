@@ -1,0 +1,3 @@
+The bias? resistor was connected to the wrong node.
++ and - are the wrong way around to the thermocouples. In order to fix this you need to actually reverse the connections  on the board. Or tweak it so you can mount the sockets if you want to use them on the other side
+However I suggest leaving this because quite honestly the terminal blocks are more appropriate. So instead consider making the holes smaller for the terminal blocks easier to solder.
